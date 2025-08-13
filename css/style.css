@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.game{
+    background-color: black;
+    height: 100vh;
+}
+
+.box-container{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.box{
+    background-color: greenyellow;
+    width: 200px;
+    height: 200px;
+}
+
+.box-container__raw-one,
+.box-container__raw-two,
+.box-container__raw-three{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.box:hover{
+    background-color: rgba(72, 173, 22, 0.803);
+}
